@@ -1,0 +1,192 @@
+{
+  "weekLabel": "Nov 23 – Nov 27, 2026",
+  "days": [
+    {
+      "date": "2026-11-23",
+      "weekday": "Mon",
+      "pre": [],
+      "post": [
+        {
+          "t": "A",
+          "n": "Agilent Technologies",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.agilent.com/about/newsroom/presrel/2026/29oct-gp26021.html",
+          "verifiedOn": "2026-11-22"
+        }
+      ],
+      "other": [
+        {
+          "t": "HPE",
+          "n": "Hewlett Packard Enterprise",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm",
+          "verifiedOn": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "weekday": "Tue",
+      "pre": [
+        {
+          "t": "ADI",
+          "n": "Analog Devices (07:00 ET)",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://www.analog.com/en/newsroom/press-releases/2026/10-22-2026-adi-report-4q-fy2026-financial-results.html",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "DLTR",
+          "n": "Dollar Tree",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://corporate.dollartree.com/news-media/press-releases/detail/312/dollar-tree-inc-to-host-third-quarter-earnings-conference",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "SJM",
+          "n": "J.M. Smucker (07:00 ET)",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://s203.q4cdn.com/703080298/files/doc_news/The-J-M--Smucker-Co--to-Report-Second-Quarter-Earnings-2026.pdf",
+          "verifiedOn": "2026-11-24"
+        }
+      ],
+      "post": [
+        {
+          "t": "WDAY",
+          "n": "Workday",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://newsroom.workday.com/2026-11-02-Workday-to-Announce-Fiscal-2027-Third-Quarter-Financial-Results-on-November-24%2C-2026",
+          "verifiedOn": "2026-11-24"
+        }
+      ],
+      "other": [
+        {
+          "t": "CPG.L",
+          "n": "Compass Group",
+          "idx": [
+            "FTSE"
+          ],
+          "source": "https://www.compass-group.com/en/investors.html",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "BBY.L",
+          "n": "Balfour Beatty — trading update",
+          "idx": [
+            "FTSE"
+          ],
+          "source": "https://www.balfourbeatty.com/investors/financial-calendar/",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "KGF.L",
+          "n": "Kingfisher — Q3 trading update",
+          "idx": [
+            "FTSE"
+          ],
+          "source": "https://www.kingfisher.com/investors/financial-calendar",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "LMP.L",
+          "n": "LondonMetric — half-year results",
+          "idx": [
+            "FTSE"
+          ],
+          "source": "https://www.londonmetric.com/news-and-media/press-release/2026/26%2010%2029%20trading%20update",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "DELL",
+          "n": "Dell Technologies",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investors.delltechnologies.com/news-events/press-releases/detail/1661/dell-technologies-to-hold-conference-call-nov-24-to-discuss-third-quarter-fiscal-2027-financial-results",
+          "verifiedOn": "2026-11-24"
+        },
+        {
+          "t": "HPQ",
+          "n": "HP Inc.",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--to-Announce-Fourth-Quarter-Fiscal-2026-Earnings-on-November-24-2026-and-to-Attend-Upcoming-Investor-Conferences/default.aspx",
+          "verifiedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "Wed",
+      "pre": [],
+      "post": [],
+      "other": [
+        {
+          "t": "EZJ.L",
+          "n": "easyJet — FY26 results",
+          "idx": [
+            "FTSE"
+          ],
+          "source": "https://corporate.easyjet.com/investors/financial-calendar/",
+          "verifiedOn": "2026-11-04"
+        },
+        {
+          "t": "2015.HK",
+          "n": "Li Auto",
+          "idx": [
+            "HSI"
+          ],
+          "source": "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-report-third-quarter-2026-financial-results-november",
+          "verifiedOn": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "Thu",
+      "pre": [],
+      "post": []
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "Fri",
+      "pre": [],
+      "post": [
+        {
+          "t": "3690.HK",
+          "n": "Meituan",
+          "idx": [
+            "HSI"
+          ],
+          "source": "https://www.meituan.com/en-US/investor-relations",
+          "verifiedOn": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "pre": [],
+      "post": []
+    },
+    {
+      "date": "2026-11-29",
+      "pre": [],
+      "post": []
+    }
+  ]
+}
