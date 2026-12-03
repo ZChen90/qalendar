@@ -42,3 +42,11 @@ The coverage panel distinguishes roster size from companies with known release d
 ## Earnings API
 
 `/api/earnings` is served from `functions/api/earnings.js` and documented in `docs/API.md`. It reads the week-data JSON from the deployed `index.html` through the Pages asset binding, so the API and the page always show the same data and the data format is unchanged. `_routes.json` lists the endpoint; without that entry Pages answers the path with the page HTML. Tests use synthetic fixtures: `tests/earnings-api.test.cjs`.
+
+## December 2026 redesign
+
+The page puts the week first: a one-line top bar (search, index changes, language), the week title with previous and next buttons, the filters, then the board. Sessions without events are not drawn. A weekday with nothing verified keeps its column and says so; an empty weekend gets no column and is named in a note under the board. At phone width a seven-cell strip shows the number of verified dates per day and empty days collapse into one sentence.
+
+Each event shows its index names in words, the release time on its own line, and a "Verified <date> · Source" link built from the event's `source` and `verifiedOn` fields. The two-letter gradient tiles and the coloured index badges are gone. Filter buttons use `aria-pressed` and a check mark, so the state does not rely on colour.
+
+Accessibility floor: text is 12 px or larger with at least 5.8:1 contrast in both themes, control borders are at least 3.5:1, every control shows a 2 px focus ring, controls are 32 px (44 px at phone width), and `prefers-reduced-motion` is respected. The data format, the search directory and all element ids are unchanged.
