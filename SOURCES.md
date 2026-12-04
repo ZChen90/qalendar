@@ -611,3 +611,35 @@ Held back (no issuer statement of a results release date retrieved):
 JPX: the earnings-announcement schedule page (updated 2026/11/20) still links only kessan09_1106.xlsx (as of November 5) and kessan10_1120.xlsx (as of November 19); no November-period workbook yet. The workbooks were not opened.
 
 Tooling limit in this run (as before): page retrieval was refused for URLs taken from repository files until the same URL had appeared in a web search of this run; the first refused batch stalled for about five minutes. Not checked: events dated December 15 or later already published (Nordson, Nike, Micron, General Mills, FactSet, Bunzl, Darden), this week's past entries (NetApp, Marvell, Salesforce), HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, Allgens. Directory observations, not changed: Deere (DE) is listed with market "DE" instead of "US"; Campbell's, GameStop, Chewy, Toll Brothers, CarMax, Conagra, Lamb Weston and Berkeley Group have no listing.
+
+## Daily verification — December 4, 2026
+
+Window November 30–December 27; no rollover needed. Coverage is partial: an empty day means nothing verified, not that no company reports. No event is published for today (Friday, December 4); nothing was verified for it. Quotes are as returned by the page-retrieval tool, which shortens long sentences.
+
+Added:
+- JBL Jabil, December 16, before U.S. open ("pre"): issuer notice (Business Wire, read on the issuer site) says Jabil "will release its first quarter of fiscal year 2027 financials on Wednesday, December 16, 2026, before the market opens."; the call ("Wednesday, December 16, 2026 – 8:30 a.m. ET") is separate and no release clock time is given. Index tag SPX from the embedded directory. Resolves the candidate held back on December 3. https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx
+- LEN Lennar, December 16, after U.S. close ("post"): issuer notice (dateline "MIAMI, Dec. 2, 2026") says "the Company will release its fourth quarter 2026 earnings after the market closes on December 16, 2026."; the call is on December 17, 2026 at 11:00 a.m. Eastern Time. No release clock time is given. Index tag SPX from the embedded directory. Resolves the candidate held back on December 3. https://investors.lennar.com/press-releases/2026/12-02-2026-213019513
+
+Changed or removed: none.
+
+Re-checked against an issuer page retrieved in this run, date unchanged, verifiedOn set to December 4:
+- AZO AutoZone: "will release results for its first quarter ended Saturday, November 21, 2026, before market open on Tuesday, December 8, 2026" (dateline Nov. 11, 2026). https://about.autozone.com/news-releases/news-release-details/autozone-release-first-quarter-fiscal-2027-earnings-december-8
+- SNPS Synopsys: "it will report results for the fourth quarter and fiscal year 2026 on Tuesday, Dec. 8, 2026, after market close." (dateline Nov. 5, 2026). https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026
+- CASY Casey's: "will issue second quarter 2027 results after the market closes on December 8th, 2026." https://www.businesswire.com/news/home/20261117743836/en/Caseys-Announces-Timing-of-Second-Quarter-Earnings-Release-and-Conference-Call
+- LULU lululemon: "its financial results for the third quarter fiscal 2026 will be released Tuesday, December 8, 2026."; only the 4:30 p.m. Eastern call time is given, stays in "other". https://corporate.lululemon.com/newsroom/press-releases/2026/11-24-2026-113020277
+- AVGO Broadcom: "will report its fourth quarter and fiscal year 2026 financial results" "on Wednesday, December 9, 2026 after the close of the U.S. trading session." (dateline Nov. 9, 2026). https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026
+- ADBE Adobe: "will release its fourth quarter and fiscal year 2026 results after the market closes on Wednesday, Dec. 9, 2026," followed by a call "from 2-3 p.m. Pacific Time." https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026
+- CIEN Ciena: "expects to announce its fiscal fourth quarter and year-end financial results on Thursday, December 10, 2026," "before the open of the U.S. financial markets." https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results-2026.pdf
+- 1928.T Sekisui House: the issuer's FY2026 IR calendar lists "Dec 10: Announcement of Financial Results for the 3rd Quarter of FY2026" (and "Dec 3-: Quiet Period"); no time stated, stays in "other". https://www.sekisuihouse.co.jp/english/company/financial/calendar/2026/
+
+Looked at, not re-confirmed, left as published (verifiedOn unchanged):
+- COST Costco, December 10: the issuer events page showed an "Upcoming Events" heading with no entries, and the issuer news list did not load. The issuer's November sales release (dateline Dec. 02, 2026) states no first-quarter results date. The entry still rests on the November 16 reading of the issuer calendar; nothing seen contradicts it, but it has not been confirmed for 18 days. https://investor.costco.com/events-and-presentations/default.aspx
+
+Held back (no issuer statement of a results release date retrieved):
+- Accenture December 17: the issuer notice dated December 1, 2026 says Accenture "will host a conference call at 8:00 a.m. ET on Thursday, December 17, 2026" and "An earnings news release will be issued before the call." The notice gives the call date and no explicit date or time for the release, so nothing was published. https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results
+- Oracle: still no issuer notice for the fiscal 2027 second quarter; the issuer news list showed only "Loading" and searches restricted to the issuer and PR Newswire returned only earlier quarters. Third-party pages discuss mid-December dates, which is not confirmation.
+- Cintas, Paychex, Carnival: searches returned only prior-year notices and aggregator pages; issuer pages were not read in this run.
+- Bloom Energy: searches return only the notice for fourth quarter 2025 results; nothing for fourth quarter 2026. SpaceX not checked.
+- British American Tobacco pre-close update: only broker previews found (discovery only); the issuer financial calendar was not read.
+
+Tooling limit in this run (as before): page retrieval was refused for URLs taken from repository files until the same URL had appeared in a web search of this run; the first refused batch stalled for about five minutes. Not checked: events dated December 15 or later already published (Nordson, Nike, Micron, General Mills, FactSet, Bunzl, Darden), this week's past entries, the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, Kroger, Veeva, FedEx, Allgens. No index-change announcement was seen. Directory observations from earlier runs are unchanged and were not re-examined.
