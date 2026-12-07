@@ -1,0 +1,133 @@
+{
+  "weekLabel": "Nov 30 – Dec 6, 2026",
+  "days": [
+    {
+      "date": "2026-11-30",
+      "weekday": "Mon",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "Tue",
+      "pre": [],
+      "post": [
+        {
+          "t": "NTAP",
+          "n": "NetApp",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.netapp.com/newsroom/press-releases/news-rel-20261110-705988/",
+          "verifiedOn": "2026-12-01"
+        }
+      ],
+      "other": [
+        {
+          "t": "MRVL",
+          "n": "Marvell Technology",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+          "verifiedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "Wed",
+      "pre": [],
+      "post": [
+        {
+          "t": "CRM",
+          "n": "Salesforce",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+          "verifiedOn": "2026-12-02"
+        }
+      ],
+      "other": []
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "Thu",
+      "pre": [
+        {
+          "t": "HRL",
+          "n": "Hormel Foods",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-corporation-announces-fourth-quarter-earnings-call/",
+          "verifiedOn": "2026-12-03"
+        },
+        {
+          "t": "BF-B",
+          "n": "Brown–Forman",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.brown-forman.com/article/brown-forman-second-quarter-earnings-release-and-conference-call-scheduled-december-3-2026",
+          "verifiedOn": "2026-12-03"
+        }
+      ],
+      "post": [
+        {
+          "t": "ULTA",
+          "n": "Ulta Beauty",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.ulta.com/investor/news-events/press-releases/detail/238/ulta-beauty-to-report-third-quarter-fiscal-2026-results-and",
+          "verifiedOn": "2026-12-03"
+        },
+        {
+          "t": "COO",
+          "n": "Cooper Companies (16:15 ET)",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.coopercos.com/news-releases/news-release-details/coopercompanies-announces-release-date-fourth-quarter-and-full-6",
+          "verifiedOn": "2026-12-03"
+        }
+      ],
+      "other": [
+        {
+          "t": "DG",
+          "n": "Dollar General",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-conference-call/61f86ee0-0552-4ed3-9adb-b21a0d3d1d14",
+          "verifiedOn": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "Fri",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "Sat",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "Sun",
+      "pre": [],
+      "post": [],
+      "other": []
+    }
+  ]
+}
