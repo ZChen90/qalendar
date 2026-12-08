@@ -2425,7 +2425,7 @@
     "date": "2026-12-09",
     "session": "post",
     "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-    "verifiedOn": "2026-12-07",
+    "verifiedOn": "2026-12-08",
     "evidence": "November 9 issuer notice explicitly confirms December 9 after US trading closes. 17:00 Eastern is the separate call."
   },
   {
@@ -2490,7 +2490,7 @@
     "session": "post",
     "source": "https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026",
     "evidence": "Issuer release of November 5, 2026: Synopsys \"will report results for the fourth quarter and fiscal year 2026 on Tuesday, Dec. 8, 2026, after market close.\" The 2:00 p.m. Pacific call is separate.",
-    "verifiedOn": "2026-12-07"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "1928.T",
@@ -2499,7 +2499,7 @@
     "session": "other",
     "source": "https://www.sekisuihouse.co.jp/english/company/financial/calendar/2026/",
     "evidence": "Issuer IR calendar for FY2026 lists \"Dec 10 | Announcement of Financial Results for the 3rd Quarter of FY2026\"; no time stated. Earlier verified from the JPX schedule workbook as of November 19.",
-    "verifiedOn": "2026-12-07"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "SJM",
@@ -2561,9 +2561,9 @@
     "name": "AutoZone",
     "date": "2026-12-08",
     "session": "pre",
-    "source": "https://about.autozone.com/news-releases/news-release-details/autozone-release-first-quarter-fiscal-2027-earnings-december-8",
-    "evidence": "Issuer release of November 11: first quarter fiscal 2027 results before market open on Tuesday, December 8, 2026; the 10:00 a.m. ET call is separate.",
-    "verifiedOn": "2026-12-07"
+    "source": "https://www.globenewswire.com/news-release/2026/11/11/3401153/3935/en/index.html",
+    "evidence": "Issuer release on GlobeNewswire (dateline Nov. 11, 2026): AutoZone \"will release results for its first quarter ended Saturday, November 21, 2026, before market open on Tuesday, December 8, 2026\".",
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "CIEN",
@@ -2572,7 +2572,7 @@
     "session": "pre",
     "source": "https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results-2026.pdf",
     "evidence": "Issuer release of November 12: expects to announce fiscal fourth quarter and year-end results on Thursday, December 10, 2026, before the open of the U.S. financial markets; the 8:30 a.m. Eastern webcast is separate.",
-    "verifiedOn": "2026-12-07"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "HPE",
@@ -2600,7 +2600,7 @@
     "session": "other",
     "source": "https://corporate.lululemon.com/newsroom/press-releases/2026/11-24-2026-113020277",
     "evidence": "Issuer release of November 24: financial results for the third quarter fiscal 2026 will be released Tuesday, December 8, 2026. No release time is stated; the 4:30 p.m. Eastern call is separate.",
-    "verifiedOn": "2026-12-07"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "BF-B",
@@ -2618,7 +2618,7 @@
     "session": "post",
     "source": "https://www.businesswire.com/news/home/20261117743836/en/Caseys-Announces-Timing-of-Second-Quarter-Earnings-Release-and-Conference-Call",
     "evidence": "Issuer release on Business Wire (November 17, 2026): Casey's will issue second quarter 2027 results after the market closes on December 8th, 2026; the conference call on December 9 at 7:30am central is separate.",
-    "verifiedOn": "2026-12-07"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "NDSN",
@@ -2627,7 +2627,7 @@
     "session": "post",
     "source": "https://investors.nordson.com/news/news-details/2026/Nordson-Corporation-Announces-Earnings-Release-and-Webcast-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
     "evidence": "Issuer release of November 6, 2026: will release fourth quarter and fiscal year 2026 earnings on December 15, 2026, after the close of the market; the webcast on December 16 at 8:30 AM ET is separate.",
-    "verifiedOn": "2026-11-30"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "GIS",
@@ -2672,7 +2672,7 @@
     "session": "post",
     "source": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026",
     "evidence": "Issuer release on Business Wire: Adobe \"will release its fourth quarter and fiscal year 2026 results after the market closes on Wednesday, Dec. 9, 2026\"; the 2-3 p.m. Pacific call is separate and no release clock time is given.",
-    "verifiedOn": "2026-12-07"
+    "verifiedOn": "2026-12-08"
   },
   {
     "ticker": "JBL",
