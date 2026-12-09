@@ -2425,7 +2425,7 @@
     "date": "2026-12-09",
     "session": "post",
     "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-    "verifiedOn": "2026-12-08",
+    "verifiedOn": "2026-12-09",
     "evidence": "November 9 issuer notice explicitly confirms December 9 after US trading closes. 17:00 Eastern is the separate call."
   },
   {
@@ -2499,7 +2499,7 @@
     "session": "other",
     "source": "https://www.sekisuihouse.co.jp/english/company/financial/calendar/2026/",
     "evidence": "Issuer IR calendar for FY2026 lists \"Dec 10 | Announcement of Financial Results for the 3rd Quarter of FY2026\"; no time stated. Earlier verified from the JPX schedule workbook as of November 19.",
-    "verifiedOn": "2026-12-08"
+    "verifiedOn": "2026-12-09"
   },
   {
     "ticker": "SJM",
@@ -2572,7 +2572,7 @@
     "session": "pre",
     "source": "https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results-2026.pdf",
     "evidence": "Issuer release of November 12: expects to announce fiscal fourth quarter and year-end results on Thursday, December 10, 2026, before the open of the U.S. financial markets; the 8:30 a.m. Eastern webcast is separate.",
-    "verifiedOn": "2026-12-08"
+    "verifiedOn": "2026-12-09"
   },
   {
     "ticker": "HPE",
@@ -2627,7 +2627,7 @@
     "session": "post",
     "source": "https://investors.nordson.com/news/news-details/2026/Nordson-Corporation-Announces-Earnings-Release-and-Webcast-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
     "evidence": "Issuer release of November 6, 2026: will release fourth quarter and fiscal year 2026 earnings on December 15, 2026, after the close of the market; the webcast on December 16 at 8:30 AM ET is separate.",
-    "verifiedOn": "2026-12-08"
+    "verifiedOn": "2026-12-09"
   },
   {
     "ticker": "GIS",
@@ -2672,16 +2672,16 @@
     "session": "post",
     "source": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026",
     "evidence": "Issuer release on Business Wire: Adobe \"will release its fourth quarter and fiscal year 2026 results after the market closes on Wednesday, Dec. 9, 2026\"; the 2-3 p.m. Pacific call is separate and no release clock time is given.",
-    "verifiedOn": "2026-12-08"
+    "verifiedOn": "2026-12-09"
   },
   {
     "ticker": "JBL",
     "name": "Jabil",
     "date": "2026-12-16",
     "session": "pre",
-    "source": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx",
-    "evidence": "Issuer notice (Business Wire, read on the issuer site): Jabil \"will release its first quarter of fiscal year 2027 financials on Wednesday, December 16, 2026, before the market opens.\" The 8:30 a.m. ET call is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-04"
+    "source": "https://s27.q4cdn.com/276975351/files/doc_news/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set-2026.pdf",
+    "evidence": "Issuer notice (PDF copy on the issuer's investor-relations file host): Jabil will release its first quarter of fiscal year 2027 financials \"on Wednesday, December 16, 2026, before the market opens.\" The 8:30 a.m. ET call is separate; no release clock time is given.",
+    "verifiedOn": "2026-12-09"
   },
   {
     "ticker": "LEN",
@@ -2691,5 +2691,23 @@
     "source": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513",
     "evidence": "Issuer notice (dateline Dec. 2, 2026): \"the Company will release its fourth quarter 2026 earnings after the market closes on December 16, 2026.\" The conference call is on December 17, 2026 at 11:00 a.m. Eastern Time.",
     "verifiedOn": "2026-12-04"
+  },
+  {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "date": "2026-12-14",
+    "session": "post",
+    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+    "evidence": "Issuer notice (dateline \"AUSTIN, Texas, Dec. 7, 2026 /PRNewswire/\"): \"its second quarter fiscal year 2027 results will be released on Monday, December 14th, after the close of the market.\" The 4:00 p.m. Central Time call is separate; no release clock time is given.",
+    "verifiedOn": "2026-12-09"
+  },
+  {
+    "ticker": "PAYX",
+    "name": "Paychex",
+    "date": "2026-12-22",
+    "session": "pre",
+    "source": "https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html",
+    "evidence": "Issuer wire release (dateline \"ROCHESTER, N.Y., Dec. 08, 2026 (GLOBE NEWSWIRE)\"): Paychex is scheduled to release its second quarter fiscal 2027 financial results on December 22, 2026, \"before the financial markets open.\" The 9:30 a.m. ET call is separate; no release clock time is given.",
+    "verifiedOn": "2026-12-09"
   }
 ]
