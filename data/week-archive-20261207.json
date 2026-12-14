@@ -1,0 +1,145 @@
+{
+  "weekLabel": "Dec 7 – Dec 13, 2026",
+  "days": [
+    {
+      "date": "2026-12-07",
+      "weekday": "Mon",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "pre": [
+        {
+          "t": "AZO",
+          "n": "AutoZone",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.globenewswire.com/news-release/2026/11/11/3401153/3935/en/index.html",
+          "verifiedOn": "2026-12-08"
+        }
+      ],
+      "post": [
+        {
+          "t": "SNPS",
+          "n": "Synopsys",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026",
+          "verifiedOn": "2026-12-08"
+        },
+        {
+          "t": "CASY",
+          "n": "Casey's",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://www.businesswire.com/news/home/20261117743836/en/Caseys-Announces-Timing-of-Second-Quarter-Earnings-Release-and-Conference-Call",
+          "verifiedOn": "2026-12-08"
+        }
+      ],
+      "other": [
+        {
+          "t": "LULU",
+          "n": "Lululemon Athletica",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://corporate.lululemon.com/newsroom/press-releases/2026/11-24-2026-113020277",
+          "verifiedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "Wed",
+      "pre": [],
+      "post": [
+        {
+          "t": "AVGO",
+          "n": "Broadcom",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+          "verifiedOn": "2026-12-09"
+        },
+        {
+          "t": "ADBE",
+          "n": "Adobe",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://www.businesswire.com/news/home/20261130782590/en/Adobe-to-Announce-Q4-FY2026-Earnings-Results-on-Dec.-9-2026",
+          "verifiedOn": "2026-12-09"
+        }
+      ],
+      "other": []
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "pre": [
+        {
+          "t": "CIEN",
+          "n": "Ciena",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results-2026.pdf",
+          "verifiedOn": "2026-12-10"
+        }
+      ],
+      "post": [],
+      "other": [
+        {
+          "t": "COST",
+          "n": "Costco",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://investor.costco.com/events-and-presentations/",
+          "verifiedOn": "2026-11-16"
+        },
+        {
+          "t": "1928.T",
+          "n": "Sekisui House",
+          "idx": [
+            "N225"
+          ],
+          "source": "https://www.sekisuihouse.co.jp/english/company/financial/calendar/2026/",
+          "verifiedOn": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "Fri",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "Sat",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sun",
+      "pre": [],
+      "post": [],
+      "other": []
+    }
+  ]
+}
