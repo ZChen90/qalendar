@@ -2472,7 +2472,7 @@
     "time": "16:15 ET",
     "source": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call",
     "evidence": "Issuer release (dateline \"BEAVERTON, Ore.--(BUSINESS WIRE)--\", November 20, 2026): results will be released \"on Thursday, December 17, 2026, at approximately 1:15 p.m. PT\", following the close of regular stock market trading hours; 1:15 p.m. PT is 16:15 ET. The 2:00 p.m. PT conference call is separate.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "MU",
@@ -2481,7 +2481,7 @@
     "session": "other",
     "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
     "evidence": "Issuer November 19 notice title explicitly says report fiscal first quarter results December 17. Body gives conference-call time only; release session remains unknown.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "SNPS",
@@ -2636,7 +2636,7 @@
     "session": "other",
     "source": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx",
     "evidence": "Issuer release of November 19, 2026 on the issuer's investor-relations site: \"General Mills, Inc. (NYSE: GIS) plans to report results for its fiscal 2027 second quarter on December 17, 2026.\"; the press release \"will be issued that morning\" with no clock time or reference to the market open, and the 8 a.m. CT webcast is separate, so the session is left unconfirmed.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "FDS",
@@ -2645,7 +2645,7 @@
     "session": "other",
     "source": "https://investor.factset.com/news-releases/news-release-details/factset-schedules-first-quarter-2027-earnings-call",
     "evidence": "Issuer release (dateline \"NORWALK, Conn., Nov. 23, 2026 (GLOBE NEWSWIRE)\") on the issuer's investor-relations site: FactSet \"will release its financial and operating results for the first quarter fiscal 2027\" \"on Thursday, December 17, 2026.\" No release time is stated; the 9:00 a.m. Eastern call is separate.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "BNZL.L",
@@ -2654,7 +2654,7 @@
     "session": "other",
     "source": "https://www.bunzl.com/investors/shareholder-information/financial-calendar/",
     "evidence": "Issuer financial calendar, under 2026: \"17/12/2026 Pre-close trading statement\". No time is stated.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "DRI",
@@ -2663,7 +2663,7 @@
     "session": "pre",
     "source": "https://investor.darden.com/news/news-details/2026/Darden-Restaurants-to-Release-Fiscal-2027-Second-Quarter-Results-on-December-18-2026/default.aspx",
     "evidence": "Issuer notice of November 18, 2026: Darden \"plans to release its fiscal 2027 second quarter financial results before the market opens on Friday, December 18, 2026.\" The 8:30 a.m. ET call is separate.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "ADBE",
@@ -2681,7 +2681,7 @@
     "session": "pre",
     "source": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx",
     "evidence": "Issuer notice on the issuer's investor-relations site: Jabil \"will release its first quarter of fiscal year 2027 financials on Wednesday, December 16, 2026, before the market opens.\" The 8:30 a.m. ET call is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "LEN",
@@ -2708,7 +2708,7 @@
     "session": "pre",
     "source": "https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html",
     "evidence": "Issuer wire release (dateline \"ROCHESTER, N.Y., Dec. 08, 2026 (GLOBE NEWSWIRE)\"): Paychex is scheduled to release its second quarter fiscal 2027 financial results on December 22, 2026, \"before the financial markets open.\" The 9:30 a.m. ET call is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-09"
+    "verifiedOn": "2026-12-16"
   },
   {
     "ticker": "8233.T",
@@ -2728,5 +2728,50 @@
     "source": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
     "evidence": "Issuer investor-relations press release (dateline \"ROCHESTER, N.Y., Dec. 10, 2026 (GLOBE NEWSWIRE)\"): the company will report third quarter fiscal 2027 results \"on Wednesday, January 6, 2027, after the close of the U.S. markets.\" The 8:00 a.m. ET call on January 7, 2027 is separate; no release clock time is given.",
     "verifiedOn": "2026-12-14"
+  },
+  {
+    "ticker": "CTAS",
+    "name": "Cintas",
+    "date": "2026-12-17",
+    "session": "other",
+    "source": "https://www.businesswire.com/news/home/20261203578328/en/Cintas-Corporation-Announces-Webcast-for-Second-Quarter-Fiscal-Year-2027-Results",
+    "evidence": "Issuer wire release (dateline \"CINCINNATI--(BUSINESS WIRE)--\", December 3, 2026): Cintas \"today announced that it will release fiscal year 2027 second quarter results\" \"on Thursday, December 17, 2026.\" No release time or reference to the market open is stated; the 10:00 a.m. Eastern webcast is separate.",
+    "verifiedOn": "2026-12-16"
+  },
+  {
+    "ticker": "NXT.L",
+    "name": "Next plc — Q4 trading statement",
+    "date": "2027-01-06",
+    "session": "other",
+    "source": "https://www.nextplc.co.uk/investors/financial-calendar",
+    "evidence": "Issuer financial calendar lists \"06 Jan 2027\" \"Q4 Trading Statement\" (not marked provisional). No time is stated on the page.",
+    "verifiedOn": "2026-12-16"
+  },
+  {
+    "ticker": "SBRY.L",
+    "name": "Sainsbury's — third quarter trading statement",
+    "date": "2027-01-08",
+    "session": "other",
+    "source": "https://corporate.sainsburys.co.uk/investors/financial-calendar/",
+    "evidence": "Issuer financial calendar lists \"08 January 2027\" \"Third Quarter Trading Statement 2026-27\". No release time is stated in the page text.",
+    "verifiedOn": "2026-12-16"
+  },
+  {
+    "ticker": "MKS.L",
+    "name": "Marks & Spencer — Christmas trading statement",
+    "date": "2027-01-08",
+    "session": "other",
+    "source": "https://corporate.marksandspencer.com/investors/our-performance-updates/financial-calendar",
+    "evidence": "Issuer financial calendar lists \"08 Jan 2027\" \"2026/27 Christmas Trading Statement\". No time is stated.",
+    "verifiedOn": "2026-12-16"
+  },
+  {
+    "ticker": "6506.T",
+    "name": "Yaskawa Electric",
+    "date": "2027-01-08",
+    "session": "other",
+    "source": "https://www.yaskawa.co.jp/ir/news/1850268",
+    "evidence": "Issuer IR news of November 30, 2026 (Japanese): \"2026年度第3四半期決算は、2027年1月8日（金）発表予定です。\" (fiscal 2026 third-quarter results scheduled for announcement on Friday, January 8, 2027). No time is stated; the issuer IR calendar shows the same date.",
+    "verifiedOn": "2026-12-16"
   }
 ]
