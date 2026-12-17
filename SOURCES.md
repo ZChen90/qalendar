@@ -922,3 +922,45 @@ Held back (no issuer page stating a results release date could be read):
 Index changes: none newly seen. The directory still needs a reviewed update for the changes already recorded (effective December 21) and should be checked against Nasdaq's annual reconstitution announcement of December 11, which was not read in this run.
 
 Tooling limit in this run (as before): page retrieval was refused for URLs that had not appeared in a web search of this run; one refused batch stalled for about five minutes. Not checked: Takashimaya (December 25) and Constellation Brands (January 6) among published events, the week of December 28, the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI (Samsung Electronics earnings guidance) and SSE constituents, British American Tobacco, Lamb Weston, RPM, McCormick. Directory observations from earlier runs are unchanged and were not re-examined.
+
+## Daily verification — December 17, 2026
+
+Window December 14, 2026–January 10, 2027; no rollover needed. Coverage is partial: an empty day means nothing verified, not that no company reports. Quotes are as returned by the page-retrieval tool, which shortens long sentences and in most cases served a stored copy of the page (retrieved December 16 unless noted).
+
+Added (in "other": date stated by the issuer, release time not stated):
+- 3382.T Seven & i Holdings, January 7, 2027: the issuer's IR calendar for the fiscal year ending February 2027 lists "1月7日(予定)" "2027年2月期　第3四半期決算発表" (third-quarter results announcement, January 7, marked scheduled). No time stated. Held back in earlier runs because the English calendar page loads without entries; the Japanese page was readable in this run. Tag N225 from the embedded directory. https://www.7andi.com/ir/stocks/calendar/2026.html
+
+Changed or removed: none. No date changed.
+
+Re-checked against an issuer page or the issuer's own wire release retrieved in this run, date unchanged, verifiedOn set to December 17:
+- NKE Nike (today, after U.S. close, 16:15 ET): "plans to release its second quarter fiscal 2027 financial results" "on Thursday, December 17, 2026, at approximately 1:15 p.m. PT, following the close of regular stock market trading hours."; call "beginning at 2:00 p.m. PT". No rescheduling notice. https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call
+- MU Micron (today): issuer notice headed "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026" (dateline "BOISE, Idaho, Nov. 19, 2026 (GLOBE NEWSWIRE)"); the body gives only the call, "Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time", so the event stays in "other". No rescheduling notice. https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx
+- GIS General Mills (today): the issuer's PDF notice (the published source remains the issuer press-release page) says "General Mills, Inc. (NYSE: GIS) plans to report results for its fiscal 2027 second quarter on December 17, 2026."; release "will be issued that morning", webcast "at 8 a.m. CT". No reference to the market open, stays in "other". https://s29.q4cdn.com/993087495/files/doc_events/2026/Dec/17/F27-Q2-Earnings-Announcement.pdf
+- FDS FactSet (today): the issuer's GlobeNewswire release (the published source remains the issuer news page) says FactSet "will release its financial and operating results for the first quarter fiscal 2027" on Thursday, December 17, 2026 (dateline "NORWALK, Conn., Nov. 23, 2026 (GLOBE NEWSWIRE)"); only the call time, 9:00 a.m. Eastern, is given, stays in "other". https://www.globenewswire.com/news-release/2026/11/23/3408220/7768/en/index.html
+- BNZL.L Bunzl (today): the issuer's financial calendar lists "17/12/2026" "Pre-close trading statement"; no time stated, stays in "other". https://www.bunzl.com/investors/shareholder-information/financial-calendar/
+- DRI Darden Restaurants (December 18, before U.S. open): "plans to release its fiscal 2027 second quarter financial results before the market opens on Friday, December 18, 2026." (dateline "ORLANDO, Fla., Nov. 18, 2026 /PRNewswire/"); call 8:30 a.m. ET. Retrieval date of the copy not reported by the tool. https://investor.darden.com/news/news-details/2026/Darden-Restaurants-to-Release-Fiscal-2027-Second-Quarter-Results-on-December-18-2026/default.aspx
+- PAYX Paychex (December 22, before U.S. open): "is scheduled to release financial results for its fiscal 2027 second quarter ended November 30, 2026" on Tuesday, December 22, 2026, before the financial markets open (dateline "ROCHESTER, N.Y., Dec. 08, 2026 (GLOBE NEWSWIRE)"); call 9:30 a.m. ET. https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html
+- 8233.T Takashimaya (December 25, 15:30 JST; first re-check since December 10): the issuer's shareholder and investor page says "2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。" https://www.takashimaya.co.jp/corp/shareholder/index.html
+
+Looked at, not re-confirmed, left as published (verifiedOn unchanged):
+- CTAS Cintas, December 17 (today): the issuer's Business Wire release again says Cintas "will release fiscal year 2027 second quarter results on Thursday, December 17, 2026.", but the tool served the same stored copy of December 3 that the December 16 run read, so this is not a fresh check. Nothing seen contradicts the entry. verifiedOn stays December 16. https://www.businesswire.com/news/home/20261203578328/en/Cintas-Corporation-Announces-Webcast-for-Second-Quarter-Fiscal-Year-2027-Results
+
+Held back (date seen only through a syndicated copy, and the ticker has no listing in the embedded directory, so not published and not read at the issuer):
+- Lamb Weston (LW): a wire-feed copy (finviz.com, discovery only) is headed "Lamb Weston to Announce Fiscal Year 2027 Second Quarter Financial Results on January 7, 2027".
+- RPM International (RPM): a wire-feed copy (finviz.com, discovery only) is headed "RPM to Announce Fiscal 2027 Second-Quarter Results on January 5, 2027".
+- Still held back for the same directory reason (not re-read): CarMax (KMX, December 17), Conagra Brands (CAG, January 6, 2027).
+
+Held back (no issuer page stating a results release date could be read):
+- Carnival, December 18: the issuer's release page (headline "CARNIVAL CORPORATION LTD. TO HOLD CONFERENCE CALL ON FOURTH QUARTER EARNINGS", dateline "MIAMI, Dec. 9, 2026 /PRNewswire/") still shows the sentence only up to "has scheduled a conference call with analysts for Friday, December 18, 2026, at 10 a.m. (EST)" (cut off). A syndicated copy (finviz.com, discovery only) indicates the results are expected that morning; no PR Newswire original turned up in searches. Still likely publishable in "other" on December 18 (CCL, tag SPX). https://carnivalcorp.com/news-releases/news-release-details/carnival-corporation-plc-hold-conference-call-fourth-quarter-13
+- Accenture, December 17: not re-read; the issuer notice seen in earlier runs gives only the call time and "An earnings news release will be issued before the call.", no explicit release date.
+- FedEx: the issuer's upcoming-events page again has no listings, and searches of the issuer site surfaced no notice for the fiscal 2027 second quarter. https://investors.fedex.com/news-and-events/upcoming-events/default.aspx
+- Tesco (TSCO.L): the issuer's financial-calendar page again loaded without content. https://www.tescoplc.com/investors/financial-calendar
+- Aeon (8267.T): the issuer's IR calendar page loaded without entries. https://www.aeon.info/en/ir/calendar/
+- Ryohin Keikaku (7453.T): the issuer's IR calendar is an image that could not be read. https://www.ryohin-keikaku.jp/en/ir/calendar
+- Delta Air Lines: the issuer's events page showed no dated entries and no notice for the December quarter 2026 turned up. https://ir.delta.com/events-and-presentations/default.aspx
+- McCormick, Samsung Electronics (earnings guidance): searches surfaced no issuer statement of a date.
+- Bloom Energy: searches still return only the notice for fourth quarter 2025 results. SpaceX: not checked in this run.
+
+Index changes: none newly seen. The directory still needs a reviewed update for the changes already recorded (effective December 21) and should be checked against Nasdaq's annual reconstitution announcement of December 11, which was not read in this run.
+
+Tooling limit in this run (as before): page retrieval was refused for URLs that had not appeared in a web search of this run; one refused batch stalled for about five minutes. Not checked: Constellation Brands (January 6), Next, Sainsbury's, Marks & Spencer and Yaskawa (January 6–8) among published events, the week of December 28, the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, J. Front Retailing, British American Tobacco. Directory observations from earlier runs are unchanged and were not re-examined.
