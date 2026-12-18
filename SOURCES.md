@@ -964,3 +964,35 @@ Held back (no issuer page stating a results release date could be read):
 Index changes: none newly seen. The directory still needs a reviewed update for the changes already recorded (effective December 21) and should be checked against Nasdaq's annual reconstitution announcement of December 11, which was not read in this run.
 
 Tooling limit in this run (as before): page retrieval was refused for URLs that had not appeared in a web search of this run; one refused batch stalled for about five minutes. Not checked: Constellation Brands (January 6), Next, Sainsbury's, Marks & Spencer and Yaskawa (January 6–8) among published events, the week of December 28, the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, J. Front Retailing, British American Tobacco. Directory observations from earlier runs are unchanged and were not re-examined.
+
+## Daily verification — December 18, 2026
+
+Window December 14, 2026–January 10, 2027; no rollover needed. Coverage is partial: an empty day means nothing verified, not that no company reports. Quotes are as returned by the page-retrieval tool, which shortens long sentences and served stored copies of the pages (retrieval times as reported by the tool, UTC).
+
+Added: none.
+
+Changed or removed: none. No date changed.
+
+Re-checked against an issuer page, date unchanged, verifiedOn set to December 18:
+- DRI Darden Restaurants (today, before U.S. open): the issuer's news-release page (copy retrieved December 17, 22:34 UTC, i.e. after the previous run) says Darden "plans to release its fiscal 2027 second quarter financial results before the market opens on Friday, December 18, 2026." (dateline "ORLANDO, Fla., Nov. 18, 2026 /PRNewswire/"); the published source page gives the same sentence and the call "on Friday, December 18, 2026, at 8:30 a.m. ET", with no mention of rescheduling. https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results
+
+Looked at, not freshly re-confirmed, left as published (verifiedOn stays December 17):
+- PAYX Paychex, December 22 (before U.S. open): the issuer's GlobeNewswire release again says "on Tuesday, December 22, 2026, before the financial markets open.", but the copy served was retrieved December 17, 07:33 UTC, about the time of the previous run, so this is not counted as a new check. The issuer's IR calendar (copy of December 17, 12:41 UTC) lists the "Second Quarter Fiscal 2027 Earnings Release Conference Call" on December 22, 2026 at 9:30 am EST, which is consistent but states only the call. https://investor.paychex.com/news-events/ir-calendar
+- 8233.T Takashimaya, December 25 (15:30 JST): the issuer's shareholder and investor page again says "2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。", but the copy served was retrieved December 17, 07:06 UTC, the time of the previous run, so this is not counted as a new check. https://www.takashimaya.co.jp/corp/shareholder/
+Nothing seen contradicts either entry.
+
+Held back (no issuer page stating a results release date could be read):
+- Carnival, December 18 (today): the issuer's release page (headline "CARNIVAL CORPORATION LTD. TO HOLD CONFERENCE CALL ON FOURTH QUARTER EARNINGS", dateline "MIAMI, Dec. 9, 2026 /PRNewswire/") still ends at the conference call "for Friday, December 18, 2026, at 10 a.m." to discuss the fourth quarter; the issuer's events page lists "December 18, 2026", 10:00 am to 11:00 am, "Fourth Quarter 2026 Earnings", "Carnival Corporation Ltd. To Hold Conference Call on 2026 4Q Earnings", which is the call only. The PR Newswire issuer list served a copy of December 13 without any December 2026 release, and searches returned only syndicated copies (discovery only). Not published; CCL (tag SPX) therefore does not appear on today's board although it very probably reports this morning. https://www.carnivalcorp.com/events/
+- FedEx: the issuer's upcoming-events and earnings-releases pages loaded without entries (copies of December 17); no notice for the fiscal 2027 second quarter found. https://investors.fedex.com/news-and-events/earnings-releases/default.aspx
+- Delta Air Lines: the issuer's news page loaded without items (copy of December 17). https://ir.delta.com/news/default.aspx
+- Tesco (TSCO.L): the issuer's investors and interim-results pages loaded without content; the financial-calendar page was not retried. https://www.tescoplc.com/investors
+- Aeon (8267.T): the issuer's IR calendar page again loaded without entries. https://www.aeon.info/en/ir/calendar/
+- Nitori (9843.T): the issuer's IR calendar could not be fetched (the site's robots rules were unreachable). https://www.nitorihd.co.jp/ir/calendar/
+- McCormick: a search of the issuer site surfaced only last year's notice (results on January 22, 2026).
+- Bloom Energy: the issuer's events calendar showed no upcoming event (copy of December 17); no notice for fourth quarter 2026 results found. SpaceX: not checked in this run.
+- JPX earnings-announcement schedule: the page (updated 2026/12/04) offers workbooks for companies with quarter ends in October and November 2026 (as of December 3), but the workbook was returned as binary data by the retrieval tool and direct download is blocked by this environment's network settings, so it could not be read. https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html
+- Seen only through aggregator headlines (discovery only), none with a listing in the embedded directory, not read at the issuer and not published: RPM International (January 5, 2027), UniFirst (January 6, 2027), Acuity (January 7, 2027), Enerpac Tool Group (January 5, 2027). Still held back for the same directory reason (not re-read): Conagra Brands (CAG, January 6, 2027), Lamb Weston (LW, January 7, 2027).
+
+Index changes: none newly seen. The directory still needs a reviewed update for the changes already recorded (effective December 21: Anthropic to the Nasdaq-100, Cheniere Energy and Roivant Sciences to the S&P 500; ANT, LNG and ROIV have no listing in the embedded directory) and should be checked against Nasdaq's annual reconstitution announcement of December 11, which was not read in this run.
+
+Tooling limit in this run (as before): page retrieval was refused for URLs that had not appeared in a web search of this run; one refused batch stalled for about five minutes. Not checked: Constellation Brands (January 6), Next, Seven & i, Sainsbury's, Marks & Spencer and Yaskawa (January 6–8) among published events, the week of December 28, HKEX results notices, London RNS, DAX, CAC, KOSPI (Samsung Electronics earnings guidance) and SSE constituents, J. Front Retailing, Ryohin Keikaku, British American Tobacco. Directory observations from earlier runs are unchanged and were not re-examined.
