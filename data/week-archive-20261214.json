@@ -1,0 +1,162 @@
+{
+  "weekLabel": "Dec 14 – Dec 20, 2026",
+  "days": [
+    {
+      "date": "2026-12-14",
+      "weekday": "Mon",
+      "pre": [],
+      "post": [
+        {
+          "t": "ORCL",
+          "n": "Oracle",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+          "verifiedOn": "2026-12-14"
+        }
+      ],
+      "other": []
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Tue",
+      "pre": [],
+      "post": [
+        {
+          "t": "NDSN",
+          "n": "Nordson Corporation",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investors.nordson.com/news/news-details/2026/Nordson-Corporation-Announces-Earnings-Release-and-Webcast-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx",
+          "verifiedOn": "2026-12-14"
+        }
+      ],
+      "other": []
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Wed",
+      "pre": [
+        {
+          "t": "JBL",
+          "n": "Jabil",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx",
+          "verifiedOn": "2026-12-16"
+        }
+      ],
+      "post": [
+        {
+          "t": "LEN",
+          "n": "Lennar",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513",
+          "verifiedOn": "2026-12-04"
+        }
+      ],
+      "other": []
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Thu",
+      "pre": [],
+      "post": [
+        {
+          "t": "NKE",
+          "n": "Nike (16:15 ET)",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call",
+          "verifiedOn": "2026-12-17"
+        }
+      ],
+      "other": [
+        {
+          "t": "MU",
+          "n": "Micron",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "t": "GIS",
+          "n": "General Mills",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "t": "FDS",
+          "n": "FactSet",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.factset.com/news-releases/news-release-details/factset-schedules-first-quarter-2027-earnings-call",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "t": "BNZL.L",
+          "n": "Bunzl — pre-close trading statement",
+          "idx": [
+            "FTSE"
+          ],
+          "source": "https://www.bunzl.com/investors/shareholder-information/financial-calendar/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "t": "CTAS",
+          "n": "Cintas",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://www.businesswire.com/news/home/20261203578328/en/Cintas-Corporation-Announces-Webcast-for-Second-Quarter-Fiscal-Year-2027-Results",
+          "verifiedOn": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Fri",
+      "pre": [
+        {
+          "t": "DRI",
+          "n": "Darden Restaurants",
+          "idx": [
+            "SPX"
+          ],
+          "source": "https://investor.darden.com/news/news-details/2026/Darden-Restaurants-to-Release-Fiscal-2027-Second-Quarter-Results-on-December-18-2026/default.aspx",
+          "verifiedOn": "2026-12-18"
+        }
+      ],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "Sat",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "Sun",
+      "pre": [],
+      "post": [],
+      "other": []
+    }
+  ]
+}

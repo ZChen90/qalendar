@@ -2708,7 +2708,7 @@
     "session": "pre",
     "source": "https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html",
     "evidence": "Issuer wire release (dateline \"ROCHESTER, N.Y., Dec. 08, 2026 (GLOBE NEWSWIRE)\"): Paychex is scheduled to release its second quarter fiscal 2027 financial results on December 22, 2026, \"before the financial markets open.\" The 9:30 a.m. ET call is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-17"
+    "verifiedOn": "2026-12-21"
   },
   {
     "ticker": "8233.T",
@@ -2718,7 +2718,7 @@
     "time": "15:30 JST",
     "source": "https://www.takashimaya.co.jp/corp/shareholder/index.html",
     "evidence": "Issuer investor-relations page (shareholders and investors, Japanese; last updated December 1, 2026): \"2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。\" (third-quarter results announcement for the fiscal year ending February 2027 scheduled for Friday, December 25, at 15:30). 15:30 JST is the Tokyo Stock Exchange close, so the release falls after trading.",
-    "verifiedOn": "2026-12-17"
+    "verifiedOn": "2026-12-21"
   },
   {
     "ticker": "STZ",
@@ -2782,5 +2782,92 @@
     "source": "https://www.7andi.com/ir/stocks/calendar/2026.html",
     "evidence": "Issuer IR calendar for the fiscal year ending February 2027 (Japanese): \"1月7日(予定)\" \"2027年2月期　第3四半期決算発表\" (third-quarter results announcement, January 7, scheduled). No time is stated.",
     "verifiedOn": "2026-12-17"
+  },
+  {
+    "ticker": "JPM",
+    "name": "JPMorgan Chase",
+    "date": "2027-01-14",
+    "session": "pre",
+    "time": "07:00 ET",
+    "source": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call",
+    "evidence": "Issuer release of December 18, 2026: as previously announced, the call to review fourth-quarter and full-year 2026 results is on Thursday, January 14, 2027 at 8:30 a.m. (ET); \"The results are scheduled to be released at approximately 7:00 a.m. (ET).\" The issuer's May 21, 2025 schedule lists \"Fourth-quarter 2026 – Thursday, January 14, 2027\" with results released on that date.",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "WFC",
+    "name": "Wells Fargo",
+    "date": "2027-01-14",
+    "session": "pre",
+    "time": "07:00 ET",
+    "source": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Updates-2026-Earnings-Release-Date-Information/default.aspx",
+    "evidence": "Issuer release of February 20, 2026: \"Fourth Quarter 2026 – Thursday, Jan. 14, 2027 (previously announced)\"; financial results \"will be released at approximately 7:00 a.m. Eastern time\" and the call is at 10:00 a.m. Eastern time.",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "C",
+    "name": "Citigroup",
+    "date": "2027-01-14",
+    "session": "pre",
+    "time": "08:00 ET",
+    "source": "https://www.citigroup.com/global/news/press-release/2025/citi-third-fourth-quarter-2025-and-2026-earnings-calls",
+    "evidence": "Issuer release of September 12, 2025: \"4Q26 – Thursday, January 14, 2027\"; Citigroup will issue its quarterly financial results via press release at approximately 8 a.m. (ET) on the listed dates, with the review webcast at approximately 11 a.m. (ET).",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "MS",
+    "name": "Morgan Stanley",
+    "date": "2027-01-14",
+    "session": "pre",
+    "time": "07:30 ET",
+    "source": "https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call",
+    "evidence": "Issuer release of February 19, 2026: Morgan Stanley \"will announce its fourth quarter and full-year 2026 financial results on Thursday, January 14, 2027\" at approximately 7:30 a.m. (ET); the call is at 9:30 a.m. (ET).",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "9983.T",
+    "name": "Fast Retailing",
+    "date": "2027-01-14",
+    "session": "other",
+    "source": "https://www.fastretailing.com/eng/ir/calendar/",
+    "evidence": "Issuer IR calendar: \"Jan. 14 (scheduled): Announcement of business results for 1Q to Nov 2026\". No time is stated; the page notes that scheduled dates could be subject to change.",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "PNC",
+    "name": "PNC Financial Services",
+    "date": "2027-01-15",
+    "session": "pre",
+    "time": "06:30 ET",
+    "source": "https://investor.pnc.com/news-events/financial-press-releases/detail/707/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details",
+    "evidence": "Issuer release (PITTSBURGH, Dec. 4, 2026 /PRNewswire/): PNC \"expects to report fourth quarter and full year 2026 financial results\" at approximately 6:30 a.m. (ET), Friday, Jan. 15, 2027; the investor call is at 10 a.m. (ET) that day.",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "USB",
+    "name": "U.S. Bancorp",
+    "date": "2027-01-15",
+    "session": "pre",
+    "source": "https://ir.usbank.com/news-events/news/news-details/2026/U-S--Bancorp-Updates-Date-and-Time-of-Fourth-Quarter-Earnings-Conference-Call/default.aspx",
+    "evidence": "Issuer release of November 24, 2026 on its fourth-quarter 2026 results: the company \"will now announce its results on Friday, Jan. 15, 2027 before the market opens on the NYSE.\" The call is at 11 a.m. CT; no clock time is given for the release.",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "STT",
+    "name": "State Street",
+    "date": "2027-01-15",
+    "session": "pre",
+    "time": "07:30 ET",
+    "source": "https://www.businesswire.com/news/home/20261218278770/en/State-Street-Corporation-to-Report-Fourth-Quarter-and-Full-Year-2026-Financial-Results-and-Host-Conference-Call-Webcast-on-January-15",
+    "evidence": "Issuer's Business Wire release of December 18, 2026: State Street \"plans to report its fourth-quarter and full-year 2026 financial results on Friday, January 15, 2027\" \"at approximately 7:30 a.m. ET\"; the call is at 10:00 a.m. ET.",
+    "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "CFG",
+    "name": "Citizens Financial Group",
+    "date": "2027-01-15",
+    "session": "other",
+    "source": "https://investor.citizensbank.com/about-us/newsroom/latest-news/2026/2026-12-16-140601119.aspx",
+    "evidence": "Issuer release of December 16, 2026: Citizens \"will report its fourth quarter and full year 2026 earnings on January 15, 2027.\" Only the call time, 9:00 am (ET), is given; no release time is stated.",
+    "verifiedOn": "2026-12-21"
   }
 ]
