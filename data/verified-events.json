@@ -2708,7 +2708,7 @@
     "session": "pre",
     "source": "https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html",
     "evidence": "Issuer wire release (dateline \"ROCHESTER, N.Y., Dec. 08, 2026 (GLOBE NEWSWIRE)\"): Paychex is scheduled to release its second quarter fiscal 2027 financial results on December 22, 2026, \"before the financial markets open.\" The 9:30 a.m. ET call is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-21"
+    "verifiedOn": "2026-12-22"
   },
   {
     "ticker": "8233.T",
@@ -2718,7 +2718,7 @@
     "time": "15:30 JST",
     "source": "https://www.takashimaya.co.jp/corp/shareholder/index.html",
     "evidence": "Issuer investor-relations page (shareholders and investors, Japanese; last updated December 1, 2026): \"2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。\" (third-quarter results announcement for the fiscal year ending February 2027 scheduled for Friday, December 25, at 15:30). 15:30 JST is the Tokyo Stock Exchange close, so the release falls after trading.",
-    "verifiedOn": "2026-12-21"
+    "verifiedOn": "2026-12-22"
   },
   {
     "ticker": "STZ",
@@ -2869,5 +2869,32 @@
     "source": "https://investor.citizensbank.com/about-us/newsroom/latest-news/2026/2026-12-16-140601119.aspx",
     "evidence": "Issuer release of December 16, 2026: Citizens \"will report its fourth quarter and full year 2026 earnings on January 15, 2027.\" Only the call time, 9:00 am (ET), is given; no release time is stated.",
     "verifiedOn": "2026-12-21"
+  },
+  {
+    "ticker": "UNH",
+    "name": "UnitedHealth Group",
+    "date": "2027-01-15",
+    "session": "pre",
+    "source": "https://www.unitedhealthgroup.com/newsroom/2026/2026-12-21-uhg-announces-q4-earnings-release-date.html",
+    "evidence": "Issuer newsroom release of December 21, 2026: UnitedHealth Group \"will release its fourth quarter and full year 2026 financial results on Friday, January 15, 2027, before the market opens.\" The teleconference is at 8:00 a.m. ET; no clock time is given for the release.",
+    "verifiedOn": "2026-12-22"
+  },
+  {
+    "ticker": "WTB.L",
+    "name": "Whitbread — Q3 FY27 trading update",
+    "date": "2027-01-13",
+    "session": "other",
+    "source": "https://www.whitbread.co.uk/investors/news-events-and-alerts/financial-calendar/",
+    "evidence": "Issuer financial calendar lists \"13 Jan 2027\" \"Q3 FY27 Trading Update\" as its upcoming event. No time is stated on the page.",
+    "verifiedOn": "2026-12-22"
+  },
+  {
+    "ticker": "GAW.L",
+    "name": "Games Workshop — half-year results",
+    "date": "2027-01-12",
+    "session": "other",
+    "source": "https://investor.games-workshop.com/financial-calendar",
+    "evidence": "Issuer financial calendar lists under upcoming events \"12 January 2027 – Announcement of half year results\". No time is stated on the page.",
+    "verifiedOn": "2026-12-22"
   }
 ]
