@@ -1068,3 +1068,32 @@ Held back:
 Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
 
 Tooling limit in this run (as before): page retrieval was refused for URLs that had not yet appeared in a web search of this run. Not checked: Constellation Brands (January 6), Next, Seven & i, Sainsbury's, Marks & Spencer and Yaskawa (January 6–8) and the January 14–15 U.S. bank and Fast Retailing entries among published events (all more than seven days out), the week of December 28 (no candidate found), HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, Nitori, McCormick, FedEx, British American Tobacco. Directory observations from earlier runs are unchanged and were not re-examined.
+
+## Daily verification — December 23, 2026
+
+Window December 21, 2026–January 17, 2027; no rollover needed. Coverage is partial: an empty day means nothing verified, not that no company reports. No verified event is listed for today (December 23) or tomorrow (December 24). Quotes are as returned by the page-retrieval tool, which shortens long sentences and mostly served stored copies of the pages (retrieval times as reported by the tool, UTC).
+
+Added: none.
+
+Changed or removed: none. No date changed.
+
+Re-checked, date unchanged, verifiedOn set to December 23:
+- 8233.T Takashimaya (December 25, 15:30 JST): the issuer's shareholder and investor page says "・2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。"; the page's news list runs to 2026.12.15, there is no notice of a change, and the tool reported no stored-copy date for this retrieval. https://www.takashimaya.co.jp/corp/shareholder/index.html
+
+Held back:
+- Delta Air Lines (DAL, tag SPX): the issuer's release "Delta Air Lines Announces Webcast of December Quarter and Full Year 2026 Financial Results" (dateline "ATLANTA, Dec. 22, 2026 /PRNewswire/", copy of December 22, 14:33 UTC) gives only the conference call "at 10 a.m. ET, Tuesday, January 12th, 2027." and does not say when the results will be issued. A call time is not a release date, so nothing is published; Delta very probably reports on the morning of January 12. https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-Webcast-of-December-Quarter-and-Full-Year-2026-Financial-Results/default.aspx
+- Persimmon (January 12, 2027): the issuer's financial calendar lists under "Upcoming investor events" "12 Jan 2027" "Trading Update" (no time), but Persimmon has no listing in the embedded directory, so it is not published. https://www.persimmonhomes.com/corporate/investors/financial-calendar/
+- J.B. Hunt (JBHT): the issuer's investor page (copy of December 22) shows January 15, 2027 only in a table of "Estimated Earnings Periods" for the fourth quarter of 2026; an estimate is not a confirmed date. Not published. https://investor.jbhunt.com/
+- Bank of America (BAC, fourth quarter 2026, very probably January 15 at about 6:45 a.m. ET per syndicated copies): the issuer's newsroom page again returned only "You need to enable JavaScript to run this app" (copy of December 23, 05:21 UTC); a search restricted to prnewswire.com, the issuer's investor site and sec.gov found nothing. Not published. https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027.html
+- BlackRock: searches returned only last year's notice and earlier 2026 filings; no issuer statement of a date for fourth quarter 2026.
+- Fastenal: the issuer's news page showed only "Loading..." (copy of December 22). https://investor.fastenal.com/news/default.aspx
+- Tesco (TSCO.L): the issuer's financial-calendar page again returned no content; a copy of the interim results announcement read at an aggregator does not mention the date of the Q3 and Christmas trading statement. https://www.tescoplc.com/investors/financial-calendar
+- Taylor Wimpey: the issuer's financial calendar loaded without entries (copy of December 22); the company also has no listing in the embedded directory. https://www.taylorwimpey.co.uk/corporate/investors/financial-calendar
+- Experian (EXPN.L): the issuer's financial calendar (copy of December 22) lists "Trading update, third quarter" on 02 February 2027, outside the window, with all future dates "indicative and subject to change"; nothing in January besides dividend dates. https://experianplc.com/investors/financial-calendar
+- Associated British Foods, JD Sports, Aeon, Samsung Electronics (earnings guidance): searches surfaced no issuer page stating a date for January 2027.
+- Bloom Energy: searches still return only the notice for fourth quarter 2025 results. SpaceX: searches returned only third-party pages saying no date for fourth quarter 2026 results has been announced; no issuer page read.
+- Still held back because the ticker has no listing in the embedded directory (not re-read): Conagra Brands (CAG, January 6, 2027), Lamb Weston (LW, January 7, 2027), RPM International (January 5, 2027), BNY (BK, January 15, 2027). Outside the window and not re-read: Goldman Sachs and M&T Bank (January 19), Regions Financial (January 22).
+
+Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
+
+Tooling limit in this run (as before): page retrieval was refused for a URL that had not yet appeared in a web search of this run. Not checked: Constellation Brands (January 6), Next, Seven & i, Sainsbury's, Marks & Spencer and Yaskawa (January 6–8), Games Workshop, Whitbread, UnitedHealth, the January 14–15 U.S. bank entries and Fast Retailing among published events (all more than seven days out), the week of December 28 (no candidate found), the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, Nitori, J. Front Retailing, Ryohin Keikaku, McCormick, FedEx, Charles Schwab, British American Tobacco. Directory observations from earlier runs are unchanged and were not re-examined.
