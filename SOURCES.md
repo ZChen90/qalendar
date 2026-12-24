@@ -1097,3 +1097,32 @@ Held back:
 Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
 
 Tooling limit in this run (as before): page retrieval was refused for a URL that had not yet appeared in a web search of this run. Not checked: Constellation Brands (January 6), Next, Seven & i, Sainsbury's, Marks & Spencer and Yaskawa (January 6–8), Games Workshop, Whitbread, UnitedHealth, the January 14–15 U.S. bank entries and Fast Retailing among published events (all more than seven days out), the week of December 28 (no candidate found), the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents, Nitori, J. Front Retailing, Ryohin Keikaku, McCormick, FedEx, Charles Schwab, British American Tobacco. Directory observations from earlier runs are unchanged and were not re-examined.
+
+## Daily verification — December 24, 2026
+
+Window December 21, 2026–January 17, 2027; no rollover needed. Coverage is partial: an empty day means nothing verified, not that no company reports. No verified event is listed for today (December 24); tomorrow (December 25) Takashimaya reports at 15:30 JST. Quotes are as returned by the page-retrieval tool, which shortens long sentences and mostly served stored copies of the pages (retrieval times as reported by the tool, UTC).
+
+Added (week of January 11–17, 2027; both "other" because no release time is stated):
+- 9602.T Toho, January 14, 2027: the issuer's IR calendar (copy of December 23, 10:03 UTC) lists "2027年01月14日 2027年2月期第3四半期決算発表"; no time, and no note that the date is tentative. Tag N225. https://www.toho.co.jp/ir/calendar/
+- DPLM.L Diploma, January 13, 2027 (Q1 trading update): the issuer's financial calendar lists "13 Jan 2027" "Q1 Trading Update", on the same day as "Annual General Meeting (2027)"; no time stated. Tag FTSE. https://www.diplomaplc.com/investors/financial-calendar/
+
+Changed or removed: none. No date changed.
+
+Re-checked, date unchanged, verifiedOn set to December 24:
+- 8233.T Takashimaya (December 25, 15:30 JST): the issuer's shareholder and investor page (copy of December 23, 21:49 UTC, after the previous run) says "・2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。"; the page's news list runs to 2026.12.15 and shows no notice of a change. https://www.takashimaya.co.jp/corp/shareholder/
+
+Held back:
+- Delta Air Lines (DAL): the issuer's news-hub copy of the December 22 release again gives only the conference call "at 10 a.m. ET, Tuesday, Jan. 12, 2027." and no time or date for issuing the results. A call time is not a release date; not published. https://news.delta.com/delta-air-lines-announces-webcast-december-quarter-and-full-year-2026-financial-results.md
+- Bank of America (BAC, very probably January 15, 2027 at about 6:45 a.m. ET per syndicated copies): both issuer newsroom pages again returned only "You need to enable JavaScript to run this app" (copies of December 23 and 24); the PR Newswire issuer page was served as a copy of December 10 and lists only the title "Bank of America Updates Fourth Quarter 2027 Earnings Call Time" (November 20, 2026), whose body was not read. Not published. https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027.html https://www.prnewswire.com/news-releases/bank-of-america-updates-fourth-quarter-2027-earnings-call-time-302946899.html
+- BlackRock: the issuer's events page showed no dated entries (copy of December 23); searches returned no notice for fourth quarter 2026. https://ir.blackrock.com/news-and-events/events-and-presentations/
+- Fastenal: the issuer's news page again showed only "Loading..." (copy of December 23). https://investor.fastenal.com/news/default.aspx
+- Tesco (TSCO.L): the issuer's financial-calendar page again returned no content. https://www.tescoplc.com/investors/financial-calendar
+- Aeon (8267.T): the IR calendar landing page has no dated entries. https://www.aeon.info/en/ir/calendar/ Ryohin Keikaku (7453.T): the IR page's "Future Schedule" showed only "Loading...". https://www.ryohin-keikaku.jp/en/ir J. Front Retailing (3086.T): the IR calendar is an image without text, so no date for the third-quarter results (issued December 26 last year) could be read; not published. https://www.j-front-retailing.com/ir/schedule.html
+- Samsung Electronics and LG Electronics (preliminary fourth-quarter results, usually early January): searches surfaced only third-party pages giving no issuer-confirmed date.
+- Bloom Energy: the issuer's events calendar shows no upcoming events. https://investor.bloomenergy.com/events-and-presentations/events-calendar/ SpaceX: not searched again today.
+- Outside the four-week window, issuer-stated, to be added when the window reaches it: Burberry, "21 Jan 2027: Third Quarter Trading Update" ("Dates are subject to change."), https://www.burberryplc.com/investors/financial-calendar ; Shell, fourth quarter 2026 results "On Thursday February 4ᵗʰ,2027 at 07:00 GMT", https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/advance-notice-of-fourth-quarter-2026-results-and-fourth-quarter-2026-interim-dividend-announcement.html . Goldman Sachs and M&T Bank (January 19) and Regions Financial (January 22) remain as noted earlier and were not re-read.
+- Still held back because the ticker has no listing in the embedded directory (not re-read): Conagra Brands (CAG, January 6, 2027), Lamb Weston (LW, January 7, 2027), RPM International (January 5, 2027), BNY (BK, January 15, 2027), Persimmon (January 12, 2027).
+
+Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
+
+Tooling limit in this run (as before): page retrieval was refused for a URL that had not yet appeared in a web search of this run. Not checked: the published events more than seven days out (Constellation Brands, Next, Seven & i, Sainsbury's, Marks & Spencer, Yaskawa, Games Workshop, Whitbread, UnitedHealth, the January 14–15 U.S. bank entries, Fast Retailing), the week of December 28 (no candidate found), the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents beyond the searches above, J.B. Hunt, Charles Schwab, JD Sports, Associated British Foods, Pearson, Entain, BP. Directory observations from earlier runs are unchanged and were not re-examined.

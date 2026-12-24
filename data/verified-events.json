@@ -2718,7 +2718,7 @@
     "time": "15:30 JST",
     "source": "https://www.takashimaya.co.jp/corp/shareholder/index.html",
     "evidence": "Issuer investor-relations page (shareholders and investors, Japanese; last updated December 1, 2026): \"2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。\" (third-quarter results announcement for the fiscal year ending February 2027 scheduled for Friday, December 25, at 15:30). 15:30 JST is the Tokyo Stock Exchange close, so the release falls after trading.",
-    "verifiedOn": "2026-12-23"
+    "verifiedOn": "2026-12-24"
   },
   {
     "ticker": "STZ",
@@ -2896,5 +2896,23 @@
     "source": "https://investor.games-workshop.com/financial-calendar",
     "evidence": "Issuer financial calendar lists under upcoming events \"12 January 2027 – Announcement of half year results\". No time is stated on the page.",
     "verifiedOn": "2026-12-22"
+  },
+  {
+    "ticker": "9602.T",
+    "name": "Toho",
+    "date": "2027-01-14",
+    "session": "other",
+    "source": "https://www.toho.co.jp/ir/calendar/",
+    "evidence": "The issuer's IR calendar lists \"2027年01月14日 2027年2月期第3四半期決算発表\"; no time is stated.",
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "ticker": "DPLM.L",
+    "name": "Diploma — Q1 trading update",
+    "date": "2027-01-13",
+    "session": "other",
+    "source": "https://www.diplomaplc.com/investors/financial-calendar/",
+    "evidence": "The issuer's financial calendar lists \"13 Jan 2027\" \"Q1 Trading Update\" alongside the Annual General Meeting on the same day; no time is stated.",
+    "verifiedOn": "2026-12-24"
   }
 ]
