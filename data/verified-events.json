@@ -2717,8 +2717,8 @@
     "session": "post",
     "time": "15:30 JST",
     "source": "https://www.takashimaya.co.jp/corp/shareholder/index.html",
-    "evidence": "Issuer investor-relations page (shareholders and investors, Japanese; last updated December 1, 2026): \"2027年2月期 第3四半期 決算発表は、12月25日（金）15：30を予定しております。\" (third-quarter results announcement for the fiscal year ending February 2027 scheduled for Friday, December 25, at 15:30). 15:30 JST is the Tokyo Stock Exchange close, so the release falls after trading.",
-    "verifiedOn": "2026-12-24"
+    "evidence": "The issuer's shareholder and investor page first said the results announcement for the third quarter of the fiscal year ending February 2027 was scheduled for Friday, December 25 at 15:30; read on December 25 after that time, it says the announcement was made on December 25 (Fri) at 15:30 (「12月25日（金）15：30に実施いたしました」).",
+    "verifiedOn": "2026-12-25"
   },
   {
     "ticker": "STZ",

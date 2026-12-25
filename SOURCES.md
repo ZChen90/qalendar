@@ -1126,3 +1126,28 @@ Held back:
 Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
 
 Tooling limit in this run (as before): page retrieval was refused for a URL that had not yet appeared in a web search of this run. Not checked: the published events more than seven days out (Constellation Brands, Next, Seven & i, Sainsbury's, Marks & Spencer, Yaskawa, Games Workshop, Whitbread, UnitedHealth, the January 14–15 U.S. bank entries, Fast Retailing), the week of December 28 (no candidate found), the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents beyond the searches above, J.B. Hunt, Charles Schwab, JD Sports, Associated British Foods, Pearson, Entain, BP. Directory observations from earlier runs are unchanged and were not re-examined.
+
+## Daily verification — December 25, 2026
+
+Window December 21, 2026–January 17, 2027; no rollover needed. Coverage is partial: an empty day means nothing verified, not that no company reports. Today (December 25) Takashimaya reported at 15:30 JST; no verified event is listed for tomorrow or for the week of December 28. Quotes are as returned by the page-retrieval tool, which shortens long sentences and mostly served stored copies of the pages (retrieval times as reported by the tool, UTC).
+
+Added: none.
+
+Changed or removed: none. No date changed.
+
+Re-checked, date unchanged, verifiedOn set to December 25:
+- 8233.T Takashimaya (December 25, 15:30 JST): the issuer's shareholder and investor page, read after 15:30 JST today, now says "・2027年2月期 第3四半期 決算発表は、12月25日（金）15：30に実施いたしました。" (the announcement was made at that time); the page's news list still runs to 2026.12.15. The ledger evidence was updated to this wording. https://www.takashimaya.co.jp/corp/shareholder/index.html
+
+Held back:
+- Aeon (8267.T, tag N225): the issuer's IR page lists under "今後の決算発表予定" only "2027年1月 第3週" "2027年2月期 第3四半期決算発表" (third week of January 2027, no day), with the note "＊日程は、都合により予告なく変更となる場合があります。" No exact date, so not published. https://www.aeon.info/en/ir/
+- J. Front Retailing (3086.T): the results library page was served as an outdated copy (newest period shown is the fiscal year to February 2011) and searches found only last year's third-quarter report of December 26, 2025; no issuer statement of this year's date and no sign that the report is already out. Not published. https://www.j-front-retailing.com/ir/library/financialresults.html
+- Bank of America (BAC, very probably January 15, 2027 at about 6:45 a.m. ET per syndicated copies): both issuer newsroom pages again returned only "You need to enable JavaScript to run this app" (copies of December 24); the Morningstar copy of the PR Newswire release could not be retrieved. Not published. https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027.html
+- Truist (TFC, tag SPX), outside the window: the issuer's schedule release (dateline May 1, 2025, copy of December 22) lists the call "Fourth quarter 2026 – Wednesday, January 20, 2027, at 8 a.m. ET" and does not say when the results are issued; a call time is not a release date. To be re-read when the window reaches it. https://media.truist.com/2025-05-01-Truist-provides-schedule-for-2026-earnings-conference-calls
+- J.B. Hunt (JBHT): the issuer's 2026 news page (copy of December 24) still shows only the notice for fourth quarter 2025. https://investor.jbhunt.com/news/2026
+- JD Sports (JD.L): the London Stock Exchange page for the Q3 2026/27 trading statement shows only the header ("Released On 07:00:07 19 November 2026") without the body, so no date for a January update could be read. https://www.londonstockexchange.com/en/news/article/JD./q3-2026-27-trading-statement/cb57-0d-a9-cf-8d-4fe2a5
+- BlackRock, Fastenal, Tesco, Associated British Foods, BP (trading statement), Pearson, Ryohin Keikaku, Samsung Electronics and LG Electronics (preliminary fourth-quarter results), Delta Air Lines (release time): searches returned only last year's notices, third-party pages or, for Delta, the December 22 webcast notice already read; no new issuer statement of a results date. Bloom Energy: searches still return only the notice for fourth quarter 2025 results. SpaceX: no issuer page found.
+- Still held back because the ticker has no listing in the embedded directory (not re-read): Conagra Brands (CAG, January 6, 2027), Lamb Weston (LW, January 7, 2027), RPM International (January 5, 2027), BNY (BK, January 15, 2027), Persimmon (January 12, 2027). Outside the window and not re-read: Goldman Sachs and M&T Bank (January 19), Burberry (January 21), Regions Financial (January 22), Shell (February 4).
+
+Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
+
+Tooling limit in this run (as before): page retrieval is limited to URLs that appeared in a web search of this run. Not checked: the published events more than seven days out (Constellation Brands, Next, Seven & i, Sainsbury's, Marks & Spencer, Yaskawa, Games Workshop, Whitbread, Diploma, UnitedHealth, the January 14–15 U.S. bank entries, Fast Retailing, Toho), the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI and SSE constituents beyond the searches above, Charles Schwab, Experian, Entain.
