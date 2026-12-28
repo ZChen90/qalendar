@@ -1,0 +1,75 @@
+{
+  "weekLabel": "Dec 21 – Dec 27, 2026",
+  "days": [
+    {
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Tue",
+      "pre": [
+        {
+          "t": "PAYX",
+          "n": "Paychex",
+          "idx": [
+            "SPX",
+            "NDX"
+          ],
+          "source": "https://www.globenewswire.com/news-release/2026/12/08/3417370/0/en/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-call-on-december-22-2026.html",
+          "verifiedOn": "2026-12-22"
+        }
+      ],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Wed",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "Fri",
+      "pre": [],
+      "post": [
+        {
+          "t": "8233.T",
+          "n": "Takashimaya (15:30 JST)",
+          "idx": [
+            "N225"
+          ],
+          "source": "https://www.takashimaya.co.jp/corp/shareholder/index.html",
+          "verifiedOn": "2026-12-25"
+        }
+      ],
+      "other": []
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "Sat",
+      "pre": [],
+      "post": [],
+      "other": []
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "Sun",
+      "pre": [],
+      "post": [],
+      "other": []
+    }
+  ]
+}

@@ -2727,7 +2727,7 @@
     "session": "post",
     "source": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
     "evidence": "Issuer investor-relations press release (dateline \"ROCHESTER, N.Y., Dec. 10, 2026 (GLOBE NEWSWIRE)\"): the company will report third quarter fiscal 2027 results \"on Wednesday, January 6, 2027, after the close of the U.S. markets.\" The 8:00 a.m. ET call on January 7, 2027 is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-14"
+    "verifiedOn": "2026-12-28"
   },
   {
     "ticker": "CTAS",
@@ -2745,7 +2745,7 @@
     "session": "other",
     "source": "https://www.nextplc.co.uk/investors/financial-calendar",
     "evidence": "Issuer financial calendar lists \"06 Jan 2027\" \"Q4 Trading Statement\" (not marked provisional). No time is stated on the page.",
-    "verifiedOn": "2026-12-16"
+    "verifiedOn": "2026-12-28"
   },
   {
     "ticker": "SBRY.L",
@@ -2754,7 +2754,7 @@
     "session": "other",
     "source": "https://corporate.sainsburys.co.uk/investors/financial-calendar/",
     "evidence": "Issuer financial calendar lists \"08 January 2027\" \"Third Quarter Trading Statement 2026-27\". No release time is stated in the page text.",
-    "verifiedOn": "2026-12-16"
+    "verifiedOn": "2026-12-28"
   },
   {
     "ticker": "MKS.L",
@@ -2763,7 +2763,7 @@
     "session": "other",
     "source": "https://corporate.marksandspencer.com/investors/our-performance-updates/financial-calendar",
     "evidence": "Issuer financial calendar lists \"08 Jan 2027\" \"2026/27 Christmas Trading Statement\". No time is stated.",
-    "verifiedOn": "2026-12-16"
+    "verifiedOn": "2026-12-28"
   },
   {
     "ticker": "6506.T",
@@ -2772,7 +2772,7 @@
     "session": "other",
     "source": "https://www.yaskawa.co.jp/ir/news/1850268",
     "evidence": "Issuer IR news of November 30, 2026 (Japanese): \"2026年度第3四半期決算は、2027年1月8日（金）発表予定です。\" (fiscal 2026 third-quarter results scheduled for announcement on Friday, January 8, 2027). No time is stated; the issuer IR calendar shows the same date.",
-    "verifiedOn": "2026-12-16"
+    "verifiedOn": "2026-12-28"
   },
   {
     "ticker": "3382.T",
@@ -2781,7 +2781,7 @@
     "session": "other",
     "source": "https://www.7andi.com/ir/stocks/calendar/2026.html",
     "evidence": "Issuer IR calendar for the fiscal year ending February 2027 (Japanese): \"1月7日(予定)\" \"2027年2月期　第3四半期決算発表\" (third-quarter results announcement, January 7, scheduled). No time is stated.",
-    "verifiedOn": "2026-12-17"
+    "verifiedOn": "2026-12-28"
   },
   {
     "ticker": "JPM",
@@ -2914,5 +2914,99 @@
     "source": "https://www.diplomaplc.com/investors/financial-calendar/",
     "evidence": "The issuer's financial calendar lists \"13 Jan 2027\" \"Q1 Trading Update\" alongside the Annual General Meeting on the same day; no time is stated.",
     "verifiedOn": "2026-12-24"
+  },
+  {
+    "ticker": "GS",
+    "name": "Goldman Sachs",
+    "date": "2027-01-19",
+    "session": "pre",
+    "time": "07:30 ET",
+    "source": "https://www.goldmansachs.com/pressroom/press-releases/2025/updated-conference-call-number-for-4q25-and-2026-earnings-results",
+    "evidence": "Issuer release dated December 18, 2025 lists \"Fourth quarter 2026 – Tuesday, January 19, 2027\" and says the financial results \"will be announced at approximately 7:30 am (ET) on the dates noted above\"; conference call at 9:30 am (ET).",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "MTB",
+    "name": "M&T Bank",
+    "date": "2027-01-19",
+    "session": "pre",
+    "source": "https://ir.mtb.com/news-releases/news-release-details/mt-bank-corporation-announces-fourth-quarter-2026-earnings",
+    "evidence": "Issuer release dated December 21, 2026 says fourth quarter 2026 results will be issued \"before the market opens on Tuesday, January 19, 2027.\"; conference call at 8:00 a.m. (ET). No release clock time is stated.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "FITB",
+    "name": "Fifth Third Bancorp",
+    "date": "2027-01-19",
+    "session": "pre",
+    "time": "06:30 ET",
+    "source": "https://ir.53.com/news/news-details/2025/Fifth-Third-Bancorp-Announces-Earnings-Release-Dates-for-2026-and-2027/default.aspx",
+    "evidence": "Issuer release of August 2025 lists \"Fourth Quarter 2026 – Tuesday, January 19, 2027 – 10:00 AM ET\" (the call) and says \"Financial results are expected to be available at approximately 6:30 AM ET on each of the dates listed above.\"",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "TFC",
+    "name": "Truist Financial",
+    "date": "2027-01-20",
+    "session": "pre",
+    "source": "https://media.truist.com/2026-12-21-Truist-announces-fourth-quarter-2026-earnings-call-details",
+    "evidence": "Issuer release dated December 21, 2026 says Truist \"will report fourth quarter 2026 financial results before the market opens on Wednesday, Jan. 20, 2027.\"; conference call at 8 a.m. ET. No release clock time is stated.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "KEY",
+    "name": "KeyCorp",
+    "date": "2027-01-20",
+    "session": "pre",
+    "source": "https://investor.key.com/press-releases/news-details/2025/KEYCORP-ANNOUNCES-2026-QUARTERLY-EARNINGS-CONFERENCE-CALL-DATES/default.aspx",
+    "evidence": "Issuer release dated May 12, 2025 lists \"Fourth quarter 2026 – Wednesday, January 20th, 2027 at 10 a.m. ET\" (the call) and says \"The financial results are scheduled to be released before the market opens on the dates noted above.\" No release clock time is stated.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "NFLX",
+    "name": "Netflix",
+    "date": "2027-01-21",
+    "session": "post",
+    "time": "16:01 ET",
+    "source": "https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf",
+    "evidence": "Issuer release dated December 14, 2026 says the fourth-quarter 2026 financial results will be posted on \"Thursday, January 21st, 2027, at approximately 1:01 p.m. Pacific Time\" (16:01 ET); the earnings interview begins at 1:45 p.m. Pacific Time.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "TRV",
+    "name": "Travelers",
+    "date": "2027-01-21",
+    "session": "pre",
+    "source": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Schedules-Conference-Call-to-Review-Fourth-Quarter-2026-Results/default.aspx",
+    "evidence": "Issuer release dated December 14, 2026 says Travelers will review its fourth quarter and full year 2026 results at 9 a.m. ET on Thursday, Jan. 21, \"following the release of results earlier that morning.\" No release clock time is stated.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "BRBY.L",
+    "name": "Burberry — third quarter trading update",
+    "date": "2027-01-21",
+    "session": "other",
+    "source": "https://www.burberryplc.com/investors/financial-calendar",
+    "evidence": "Issuer financial calendar lists \"21 Jan 2027: Third Quarter Trading Update\" with the note \"Dates are subject to change.\" No time is stated.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "RF",
+    "name": "Regions Financial",
+    "date": "2027-01-22",
+    "session": "pre",
+    "source": "https://ir.regions.com/news-events/press-releases/news-details/2026/Regions-Financial-Corp--Announces-Quarterly-Earnings-Release-Dates-for-2027/default.aspx",
+    "evidence": "Issuer release on its investor site says fourth-quarter 2026 results are \"To be announced pre-market open on Friday, Jan. 22, 2027.\"; conference call at 10 a.m. ET. The December 18, 2026 Business Wire notice repeats the date and \"Results to be issued pre-market open\". No release clock time is stated.",
+    "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "SLB",
+    "name": "SLB",
+    "date": "2027-01-22",
+    "session": "pre",
+    "time": "07:00 ET",
+    "source": "https://www.slb.com/newsroom/press-release/2026/pr-2026-1222-q4-earnings-call-announcement",
+    "evidence": "Issuer release dated December 22, 2026 says SLB will hold a conference call on January 22, 2027 at 9:30 a.m. U.S. Eastern time and that \"a press release regarding the results will be issued at 7:00 a.m. U.S. Eastern time\".",
+    "verifiedOn": "2026-12-28"
   }
 ]
