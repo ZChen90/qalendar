@@ -3008,5 +3008,23 @@
     "source": "https://www.slb.com/newsroom/press-release/2026/pr-2026-1222-q4-earnings-call-announcement",
     "evidence": "Issuer release dated December 22, 2026 says SLB will hold a conference call on January 22, 2027 at 9:30 a.m. U.S. Eastern time and that \"a press release regarding the results will be issued at 7:00 a.m. U.S. Eastern time\".",
     "verifiedOn": "2026-12-28"
+  },
+  {
+    "ticker": "DHI",
+    "name": "D. R. Horton",
+    "date": "2027-01-19",
+    "session": "pre",
+    "source": "https://www.businesswire.com/news/home/20261214001518/en/D.R.-Horton-Inc.-to-Release-2027-First-Quarter-Earnings-on-January-19-2027",
+    "evidence": "The issuer's Business Wire release says D.R. Horton \"will release financial results for its first quarter ended December 31, 2026 on Tuesday, January 19, 2027\" \"before the market opens\"; the conference call is at 8:30 a.m. ET that morning.",
+    "verifiedOn": "2026-12-29"
+  },
+  {
+    "ticker": "NTRS",
+    "name": "Northern Trust",
+    "date": "2027-01-21",
+    "session": "pre",
+    "source": "https://www.businesswire.com/news/home/20261221412002/en/Northern-Trust-Corporation-to-Webcast-Fourth-Quarter-2026-Earnings-Conference-Call",
+    "evidence": "The issuer's Business Wire release says Northern Trust \"will webcast its fourth quarter earnings conference call live on Thursday, January 21, 2027\" and \"The call will be conducted at 8:00 a.m. (CT), following the release that morning\" of the fourth quarter 2026 earnings press release; 8:00 a.m. CT is 9:00 a.m. ET, before the U.S. open.",
+    "verifiedOn": "2026-12-29"
   }
 ]
