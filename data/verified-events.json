@@ -2727,7 +2727,7 @@
     "session": "post",
     "source": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
     "evidence": "Issuer investor-relations press release (dateline \"ROCHESTER, N.Y., Dec. 10, 2026 (GLOBE NEWSWIRE)\"): the company will report third quarter fiscal 2027 results \"on Wednesday, January 6, 2027, after the close of the U.S. markets.\" The 8:00 a.m. ET call on January 7, 2027 is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-28"
+    "verifiedOn": "2026-12-30"
   },
   {
     "ticker": "CTAS",
@@ -2745,7 +2745,7 @@
     "session": "other",
     "source": "https://www.nextplc.co.uk/investors/financial-calendar",
     "evidence": "Issuer financial calendar lists \"06 Jan 2027\" \"Q4 Trading Statement\" (not marked provisional). No time is stated on the page.",
-    "verifiedOn": "2026-12-28"
+    "verifiedOn": "2026-12-30"
   },
   {
     "ticker": "SBRY.L",
@@ -3026,5 +3026,24 @@
     "source": "https://www.businesswire.com/news/home/20261221412002/en/Northern-Trust-Corporation-to-Webcast-Fourth-Quarter-2026-Earnings-Conference-Call",
     "evidence": "The issuer's Business Wire release says Northern Trust \"will webcast its fourth quarter earnings conference call live on Thursday, January 21, 2027\" and \"The call will be conducted at 8:00 a.m. (CT), following the release that morning\" of the fourth quarter 2026 earnings press release; 8:00 a.m. CT is 9:00 a.m. ET, before the U.S. open.",
     "verifiedOn": "2026-12-29"
+  },
+  {
+    "ticker": "UAL",
+    "name": "United Airlines Holdings",
+    "date": "2027-01-19",
+    "session": "post",
+    "source": "https://united.mediaroom.com/2026-12-28-United-to-Hold-Webcast-of-Fourth-Quarter-and-Full-Year-2026-Financial-Results",
+    "evidence": "The issuer's release (Chicago, December 28, 2026) says United will release its fourth-quarter and full-year 2026 financial results and outlook \"after the market closes on Tuesday, January 19, 2027.\"; the conference call is on Wednesday, January 20, 2027 at 9:30 a.m. CT.",
+    "verifiedOn": "2026-12-30"
+  },
+  {
+    "ticker": "IBKR",
+    "name": "Interactive Brokers",
+    "date": "2027-01-19",
+    "session": "post",
+    "time": "16:00 ET",
+    "source": "https://www.interactivebrokers.com/en/general/about/mediaRelations/12-29-26.php",
+    "evidence": "The issuer's release (dateline \"GREENWICH, CT, December 29, 2026\") says it \"plans to announce its fourth quarter financial results on Tuesday, January 19, 2027.\" \"at approximately 4:00 pm (ET)\"; the conference call is at 4:30 pm (ET) the same day.",
+    "verifiedOn": "2026-12-30"
   }
 ]

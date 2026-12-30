@@ -1220,3 +1220,31 @@ Held back:
 Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
 
 Tooling limits in this run: page retrieval is limited to URLs that appeared in a web search of this run. Not checked: any already published event (the nearest are January 6–8), the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI (other than Samsung) and SSE constituents, and most S&P 500 companies reporting January 19–22.
+
+## Daily verification — December 30, 2026
+
+No rollover: the window stays December 28, 2026–January 24, 2027. Coverage is partial: an empty day means nothing verified, not that no company reports. No verified event is listed for today (December 30), tomorrow (December 31) or the rest of this week. Quotes are as returned by the page-retrieval tool, which shortens long sentences and mostly served stored copies of the pages (retrieval times as reported by the tool, UTC).
+
+Added (both in the week of January 18–24, 2027):
+- UAL United Airlines Holdings, January 19, 2027, post (no clock time): the issuer's newsroom release (Chicago, December 28, 2026, via PR Newswire; copy of December 29, 12:44 UTC) says United will release its fourth-quarter and full-year 2026 financial results and outlook "after the market closes on Tuesday, January 19, 2027."; the conference call is on Wednesday, January 20, 2027 at 9:30 a.m. CT / 10:30 a.m. ET and is not used as a release time. Tag SPX. https://united.mediaroom.com/2026-12-28-United-to-Hold-Webcast-of-Fourth-Quarter-and-Full-Year-2026-Financial-Results
+- IBKR Interactive Brokers, January 19, 2027, post (16:00 ET): the issuer's release (dateline "GREENWICH, CT, December 29, 2026") says the company "plans to announce its fourth quarter financial results on Tuesday, January 19, 2027." "at approximately 4:00 pm (ET)"; "A conference call to discuss the company's results will be held at 4:30 pm (ET) on that day, January 19, 2027." Tag SPX. https://www.interactivebrokers.com/en/general/about/mediaRelations/12-29-26.php
+
+Changed or removed: none. No date changed.
+
+Re-checked, date unchanged, verifiedOn set to December 30 (the two published events within the next seven days, through January 6):
+- STZ Constellation Brands (January 6, after U.S. close): the issuer's news and events page (copy of December 29, 07:21 UTC) lists the December 10, 2026 release "Constellation Brands to Report Third Quarter Fiscal 2027 Financial Results on January 6, 2027" and the upcoming event "Q3 2027 Earnings Conference Call" on January 7, 2027, 8:00 am EST; no notice of a change. The release page itself (the stored source URL) could not be retrieved in this run. https://ir.cbrands.com/news-events
+- NXT.L Next (January 6): the issuer's financial calendar lists "06 Jan 2027: Q4 Trading Statement", without the asterisk that marks provisional dates ("* Indicates dates are provisional and subject to change."). https://www.nextplc.co.uk/investors/financial-calendar
+
+Held back:
+- Delta Air Lines (DAL): the issuer's newsroom release again gives only the conference call "at 10 a.m. ET, Tuesday, Jan. 12, 2027" and does not say when the results are issued. A call time is not a release date; not published. https://news.delta.com/delta-air-lines-announces-webcast-december-quarter-and-full-year-2026-financial-results.md
+- Bank of America (BAC): the newsroom page again returned only "You need to enable JavaScript to run this app." (copy of December 30, 03:34 UTC). Not published. https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/03/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027.html
+- BlackRock: the issuer's events page returned no entries (copy of December 30, 05:05 UTC) and no fourth-quarter 2026 notice surfaced. https://ir.blackrock.com/news-and-events/events-and-presentations/ Fastenal: the issuer's news page returned only "Loading...". https://investor.fastenal.com/news/default.aspx Abbott: the issuer's financial press-release list ends with the December 11, 2026 dividend release; no fourth-quarter call notice yet. https://abbott.mediaroom.com/press-releases?category=783&l=50 Texas Instruments: the issuer's news list (copy of December 29) ends on November 16, 2026; no Q4 2026 webcast notice. https://investor.ti.com/investor-news J.B. Hunt: the issuer's 2026 news page (copy of December 29) lists only the January 2026 notice. https://investor.jbhunt.com/news/2026
+- Tesco: the issuer's financial calendar page again returned no event list. https://www.tescoplc.com/investors/financial-calendar Samsung Electronics: the issuer's IR events page (copy of December 29) lists no fourth-quarter 2026 guidance or results date. https://www.samsung.com/global/ir/ir-events-presentations/events/ Aeon: only third-party pages surfaced.
+- Kinder Morgan, Intuitive, 3M, Huntington, Charles Schwab (results release, as opposed to the January 21 business update), Bloom Energy: searches surfaced no issuer notice for the coming quarter; the Huntington press-release list could not be read.
+- Outside the four-week window, issuer-stated, to be added when the window reaches it: Experian, "02 February 2027: Trading update, third quarter" ("All future dates are indicative and subject to change."), https://www.experianplc.com/investors/financial-calendar ; JD Sports Fashion, "18 February 2027: Q4 2026/27 trading statement" (marked provisional), https://www.jdplc.com/q3-2026-27-trading-statement/ ; and the items listed on December 28 and 29 (Johnson & Johnson, Halliburton, Capital One, CSX, American Express, Sage).
+- Still held back because the ticker has no listing in the embedded directory (not re-read): Conagra Brands, Lamb Weston, RPM International, BNY, Persimmon, Alcoa.
+- Procter & Gamble, GE Aerospace, Prologis (webcast-only notices, see December 28 and 29): not re-read. SpaceX: not searched.
+
+Index changes: none newly seen. The directory still needs the reviewed update described on December 21.
+
+Tooling limits in this run: page retrieval is limited to URLs that appeared in a web search of this run. Not checked: the published events of January 7–22 other than the two re-checks above, the JPX schedule workbooks, HKEX results notices, London RNS, DAX, CAC, KOSPI (other than Samsung) and SSE constituents, and most S&P 500 companies reporting January 19–22.
