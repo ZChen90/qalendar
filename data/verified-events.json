@@ -2727,7 +2727,7 @@
     "session": "post",
     "source": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
     "evidence": "Issuer investor-relations press release (dateline \"ROCHESTER, N.Y., Dec. 10, 2026 (GLOBE NEWSWIRE)\"): the company will report third quarter fiscal 2027 results \"on Wednesday, January 6, 2027, after the close of the U.S. markets.\" The 8:00 a.m. ET call on January 7, 2027 is separate; no release clock time is given.",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2027-01-01"
   },
   {
     "ticker": "CTAS",
@@ -2745,7 +2745,7 @@
     "session": "other",
     "source": "https://www.nextplc.co.uk/investors/financial-calendar",
     "evidence": "Issuer financial calendar lists \"06 Jan 2027\" \"Q4 Trading Statement\" (not marked provisional). No time is stated on the page.",
-    "verifiedOn": "2026-12-30"
+    "verifiedOn": "2027-01-01"
   },
   {
     "ticker": "SBRY.L",
@@ -2754,7 +2754,7 @@
     "session": "other",
     "source": "https://corporate.sainsburys.co.uk/investors/financial-calendar/",
     "evidence": "Issuer financial calendar lists \"08 January 2027\" \"Third Quarter Trading Statement 2026-27\". No release time is stated in the page text.",
-    "verifiedOn": "2026-12-28"
+    "verifiedOn": "2027-01-01"
   },
   {
     "ticker": "MKS.L",
@@ -2763,7 +2763,7 @@
     "session": "other",
     "source": "https://corporate.marksandspencer.com/investors/our-performance-updates/financial-calendar",
     "evidence": "Issuer financial calendar lists \"08 Jan 2027\" \"2026/27 Christmas Trading Statement\". No time is stated.",
-    "verifiedOn": "2026-12-28"
+    "verifiedOn": "2027-01-01"
   },
   {
     "ticker": "6506.T",
@@ -2772,7 +2772,7 @@
     "session": "other",
     "source": "https://www.yaskawa.co.jp/ir/news/1850268",
     "evidence": "Issuer IR news of November 30, 2026 (Japanese): \"2026年度第3四半期決算は、2027年1月8日（金）発表予定です。\" (fiscal 2026 third-quarter results scheduled for announcement on Friday, January 8, 2027). No time is stated; the issuer IR calendar shows the same date.",
-    "verifiedOn": "2026-12-28"
+    "verifiedOn": "2027-01-01"
   },
   {
     "ticker": "3382.T",
@@ -2781,7 +2781,7 @@
     "session": "other",
     "source": "https://www.7andi.com/ir/stocks/calendar/2026.html",
     "evidence": "Issuer IR calendar for the fiscal year ending February 2027 (Japanese): \"1月7日(予定)\" \"2027年2月期　第3四半期決算発表\" (third-quarter results announcement, January 7, scheduled). No time is stated.",
-    "verifiedOn": "2026-12-31"
+    "verifiedOn": "2027-01-01"
   },
   {
     "ticker": "JPM",
@@ -3045,5 +3045,14 @@
     "source": "https://www.interactivebrokers.com/en/general/about/mediaRelations/12-29-26.php",
     "evidence": "The issuer's release (dateline \"GREENWICH, CT, December 29, 2026\") says it \"plans to announce its fourth quarter financial results on Tuesday, January 19, 2027.\" \"at approximately 4:00 pm (ET)\"; the conference call is at 4:30 pm (ET) the same day.",
     "verifiedOn": "2026-12-30"
+  },
+  {
+    "ticker": "KMI",
+    "name": "Kinder Morgan",
+    "date": "2027-01-20",
+    "session": "other",
+    "source": "https://ir.kindermorgan.com/news/news-details/2026/Kinder-Morgan-Announces-2027-Financial-Outlook/default.aspx",
+    "evidence": "Issuer release of December 8, 2026 (\"Kinder Morgan Announces 2027 Financial Outlook\"): the board's January meeting is \"expected to coincide with the issuance of fourth-quarter 2026 earnings on January 20, 2027.\" No release time is stated.",
+    "verifiedOn": "2027-01-01"
   }
 ]
